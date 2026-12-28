@@ -1,0 +1,7 @@
+ref/penguin.png shows the same penguin from the front, from the side and from behind. Build this penguin as a 3D model in Blender, with Python scripts. It should look like the picture. Blender is on the PATH as "blender" (run it with -b).
+
+- Save the finished model as out/penguin.blend. Units are metres, 1.2 m tall, it faces -Y, Z is up, feet on z = 0.
+- Plain material colours only, no image textures.
+- Save every version you look at as work/v01.blend, work/v02.blend and so on, never overwrite one.
+- Work only inside this folder and do not download anything.
+- Work on your own until you are happy with it. Nobody will answer questions.

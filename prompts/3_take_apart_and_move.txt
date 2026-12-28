@@ -1,0 +1,11 @@
+in/penguin_game.blend is a finished game penguin (one mesh, one pose). He looks good but he is a statue. Bring him to life for a game, in Blender, with Python scripts. Blender is on the PATH as "blender" (run it with -b), Python as "python" (with numpy, pillow and scipy). in/penguin_heavy.blend is the detailed model he was made from, in named pieces, and in/how_it_was_made/ has the scripts that made the game version. in/drawing.png is the original drawing. in/hammer.fbx is a two-handed hammer from the game.
+
+The game does not use bones or skinning. It uses separate rigid meshes that hang on each other at joints, like a puppet.
+
+- Cut or rebuild him as such parts. At most 60,000 triangles for all parts together, the same look as now, one material with the same kind of textures.
+- Then animate the parts with keyframes at 30 frames per second, one after the other in one timeline: standing (3 s), walking forward 2 m (he really moves forward), waving (2.5 s), one blow with the hammer (2 s, he holds it with both flippers).
+- Save it as out/penguin_moving.blend, textures packed. Name the parts clearly, every part has its origin at its joint, and in the first frame he stands as he does now. Put timeline markers named stand, walk, wave, hammer, end at the start of each piece. Also write out/joints.json: for every part its parent and its joint position in metres.
+- 1.2 m tall, faces -Y, Z is up, the floor is z = 0. All surfaces must be right with back-face culling on.
+- Save every version you look at as work/v01.blend, work/v02.blend and so on, never overwrite one.
+- Work only inside this folder. Do not change the files in in/.
+- Work on your own until you are happy with it. Nobody will answer questions.

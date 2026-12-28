@@ -1,0 +1,8 @@
+in/penguin_heavy.blend is a finished penguin, but with 1.16 million triangles it is far too heavy for a game. in/drawing.png is the drawing it was made from. Make a game version of this penguin in Blender, with Python scripts. It should look as good as the heavy one and like the drawing. Blender is on the PATH as "blender" (run it with -b), Python as "python" (with numpy, pillow and scipy).
+
+- At most 40,000 triangles for the whole penguin. All surfaces must be right with back-face culling switched on.
+- One UV layout, one material, at most three square textures of 2048 px: colour, normal, roughness. Only image textures, no procedural nodes and no vertex colours.
+- Save it as out/penguin_game.blend with the textures packed inside, and the textures also as PNG files in out/. Same size, place and direction as the heavy one (1.2 m tall, faces -Y, feet on z = 0).
+- Save every version you look at as work/v01.blend, work/v02.blend and so on, never overwrite one.
+- Work only inside this folder. Do not change the files in in/.
+- Work on your own until you are happy with it. Nobody will answer questions.
