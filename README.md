@@ -33,3 +33,6 @@ Download this repository (green "Code" button, then "Download ZIP") and copy the
 `LESSONS.md` grows: when something needs more than two tries, Claude can write down what fixed it. The last three entries come from the penguin.
 
 The outline check was inspired by blender-image-to-3d (Majid Manzarpour, MIT) and reference-modeling (Colin Urban, MIT). The code is my own.
+
+## License
+MIT, see [LICENSE](LICENSE). Use the skills for whatever you like, also commercially.
